@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Srishti Properties | Buy & Rent Property</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+}
+
+header {
+    background: #102c46;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #e4c47b;
+}
+
+nav {
+    background: #183d5c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 430px;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d5a63c;
+    color: #102c46;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #102c46;
+    margin-bottom: 25px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+    color: #173d5b;
+    margin-bottom: 12px;
+}
+
+.locations {
+    background: #e9eef3;
+}
+
+.location-box {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    width: 220px;
+    font-weight: bold;
+    color: #173d5b;
+}
+
+.contact {
+    background: #102c46;
+    color: white;
+}
+
+.contact .section-title {
+    color: #e4c47b;
+}
+
+.contact p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+.contact a {
+    color: #e4c47b;
+    text-decoration: none;
+}
+
+footer {
+    background: #091d30;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SRISHTI PROPERTIES</h1>
+    <p>Your Trusted Property Partner</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#locations">Locations</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <div>
+        <h2>Find Your Dream Property</h2>
+
+        <p>
+        Buy, Sell & Rent Flats, Homes and Properties
+        </p>
+
+        <a href="#contact" class="btn">Contact Us</a>
+
+        <a href="tel:9873452385" class="btn">Call Now</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">Welcome To Srishti Properties</h2>
+
+    <div class="about">
+        <p>
+        Welcome to Srishti Properties. We help people
+        find suitable properties for buying and renting.
+
+        Whether you are looking for a flat, house or
+        residential property, contact us for assistance.
+
+        Our aim is to make your property search easier.
+        </p>
+
+        <br>
+
+        <h3>Owner: Rajesh Kumar</h3>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Buy Property</h3>
+            <p>
+            Looking to buy a flat or house?
+            Contact us to explore available options.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Rent Property</h3>
+            <p>
+            Looking for a flat or house on rent?
+            We can help you find suitable options.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Sell Property</h3>
+            <p>
+            Want to sell your property?
+            Contact Srishti Properties.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="locations" id="locations">
+
+    <h2 class="section-title">Our Service Locations</h2>
+
+    <p style="margin-bottom:25px;">
+    We deal in properties in the following areas:
+    </p>
+
+    <div class="cards">
+
+        <div class="location-box">Sarita Vihar</div>
+
+        <div class="location-box">Jasola</div>
+
+        <div class="location-box">New Friends Colony</div>
+
+        <div class="location-box">Sukhdev Vihar</div>
+
+        <div class="location-box">Mohan Cooperative</div>
+
+        <div class="location-box">Noida</div>
+
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2 class="section-title">Contact Srishti Properties</h2>
+
+    <h3>Rajesh Kumar</h3>
+
+    <p>For Buying or Renting a Flat or Property</p>
+
+    <p>
+    Phone 1:
+    <a href="tel:9873452385">9873452385</a>
+    </p>
+
+    <p>
+    Phone 2:
+    <a href="tel:9873789800">9873789800</a>
+    </p>
+
+    <p>
+    Email:
+    <a href="mailto:srishtiaepl@gmail.com">
+    srishtiaepl@gmail.com
+    </a>
+    </p>
+
+    <p>
+    Office Address:
+    <br>
+    K-41, Ground Floor,
+    Sarita Vihar,
+    New Delhi - 110076
+    </p>
+
+    <br>
+
+    <a href="tel:9873452385" class="btn">
+    Call Now
+    </a>
+
+    <a href="https://wa.me/919873452385" class="btn">
+    WhatsApp Us
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Srishti Properties. All Rights Reserved.</p>
+    <p>Owner: Rajesh Kumar</p>
+</footer>
+
+</body>
+</html>
+
+
+  
